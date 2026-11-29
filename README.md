@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Shirsha Mitra — Software Engineer · Big Data · Computer Vision" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=EDBB00&center=true&vCenter=true&width=720&lines=Building+data+pipelines+with+tiki-taka+precision+%E2%9A%BD;Hive+%C2%B7+Hadoop+%C2%B7+Spark+%C2%B7+MapReduce;Teaching+machines+to+see+depth+%F0%9F%91%81%EF%B8%8F;M%C3%A9s+que+un+coder+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=EDBB00&center=true&vCenter=true&width=720&lines=Play+Shirsha+Arcade+%F0%9F%8E%AE;Building+data+pipelines+with+tiki-taka+precision+%E2%9A%BD;Hive+%C2%B7+Hadoop+%C2%B7+Spark+%C2%B7+MapReduce;Teaching+machines+to+see+depth+%F0%9F%91%81%EF%B8%8F;M%C3%A9s+que+un+coder+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing intro" /></a>
 
 <p>
   <a href="https://github.com/shirsha2002"><img src="https://img.shields.io/badge/GitHub-shirsha2002-004D98?style=for-the-badge&logo=github&logoColor=EDBB00&labelColor=0a0f2c" alt="GitHub" /></a>
@@ -14,6 +14,31 @@
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- SHIRSHA_ARCADE_START -->
+## 🎮 Shirsha Arcade — play something I built
+
+**Small worlds. Big play.** My collection of nine arcade games, with four
+browser editions you can play instantly and the desktop code ready to explore.
+
+<p align="center">
+<a href="https://shirsha2002.github.io/shirsha-arcade/"><img src="https://raw.githubusercontent.com/shirsha2002/shirsha-arcade/main/docs/assets/arcade-banner.svg" alt="Shirsha Arcade — Play games by Shirsha Mitra" width="100%" /></a>
+</p>
+
+**[ENTER THE ARCADE ↗](https://shirsha2002.github.io/shirsha-arcade/)** · **[ALL GAME SOURCE CODE](https://github.com/shirsha2002/shirsha-arcade)**
+
+| Play now | The idea |
+| --- | --- |
+| **[Lightkeeper: The Last Beacon](https://shirsha2002.github.io/shirsha-arcade/play/lightkeeper/)** | My final project: freeze drones with light, manage battery, and restore a dark city. [Project & report](https://github.com/shirsha2002/lightkeeper) |
+| **[Skyline Strike](https://shirsha2002.github.io/shirsha-arcade/play/skyline-strike/)** | Dodge enemy fire, collect upgrades, and take on the Sky Fortress. |
+| **[Prism Breaker](https://shirsha2002.github.io/shirsha-arcade/play/prism-breaker/)** | A glowing brick breaker with paddle aiming and three stages. |
+| **[Deep Descent](https://shirsha2002.github.io/shirsha-arcade/play/deep-descent/)** | Keep moving down a hundred levels of rising platforms. |
+
+Also in the desktop collection: **Ember Maze · Iron Front · Bubble Bump ·
+Balloon Burst · Precision Pulse**. Built with C++/SFML, Python/Pygame Zero,
+and JavaScript/Canvas. Browser editions are separate adaptations of the desktop
+games, with keyboard and touch controls.
+<!-- SHIRSHA_ARCADE_END -->
 
 ## ⚽ The Starting XI — About Me
 
