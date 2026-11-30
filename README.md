@@ -166,7 +166,7 @@ A growing record of Python practice — the fundamentals behind every bigger bui
 ## ⚡ Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Lightkeeper 1.0 — The Last Beacon](https://github.com/shirsha2002/lightkeeper/releases/tag/v1.0.0) in [shirsha2002/lightkeeper](https://github.com/shirsha2002/lightkeeper)
+1. 🚀 Published release [Milestone presentation pack v0.1.0](https://github.com/shirsha2002/student-dropout-rough-sets/releases/tag/v0.1.0) in [shirsha2002/student-dropout-rough-sets](https://github.com/shirsha2002/student-dropout-rough-sets)
 <!--END_SECTION:activity-->
 
 ## 🐍 Dribbling Through Contributions — @shirsha2002
