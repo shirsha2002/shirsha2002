@@ -166,7 +166,7 @@ A growing record of Python practice — the fundamentals behind every bigger bui
 ## ⚡ Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Milestone presentation pack v0.1.0](https://github.com/shirsha2002/student-dropout-rough-sets/releases/tag/v0.1.0) in [shirsha2002/student-dropout-rough-sets](https://github.com/shirsha2002/student-dropout-rough-sets)
+1. 🚀 Published release [CornCare v1.1.0 — app and trained models](https://github.com/shirsha2002/plant-disease/releases/tag/v1.1.0) in [shirsha2002/plant-disease](https://github.com/shirsha2002/plant-disease)
 <!--END_SECTION:activity-->
 
 ## 🐍 Dribbling Through Contributions — @shirsha2002
