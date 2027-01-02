@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Shirsha Mitra — Software Engineer · Big Data · Computer Vision" />
+<a href="https://shirsha2002.github.io/"><img src="./assets/banner.svg" width="100%" alt="Shirsha Mitra — Software Engineer · Big Data · Computer Vision" /></a>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=EDBB00&center=true&vCenter=true&width=720&lines=Play+Shirsha+Arcade+%F0%9F%8E%AE;Building+data+pipelines+with+tiki-taka+precision+%E2%9A%BD;Hive+%C2%B7+Hadoop+%C2%B7+Spark+%C2%B7+MapReduce;Teaching+machines+to+see+depth+%F0%9F%91%81%EF%B8%8F;M%C3%A9s+que+un+coder+%F0%9F%94%B5%F0%9F%94%B4" alt="Typing intro" /></a>
+
+<p align="center">
+  <a href="https://shirsha2002.github.io/"><img src="https://shirsha2002.github.io/assets/portfolio-link.svg" width="364" alt="View my portfolio at shirsha2002.github.io" /></a>
+</p>
 
 <p>
   <a href="https://github.com/shirsha2002"><img src="https://img.shields.io/badge/GitHub-shirsha2002-004D98?style=for-the-badge&logo=github&logoColor=EDBB00&labelColor=0a0f2c" alt="GitHub" /></a>
